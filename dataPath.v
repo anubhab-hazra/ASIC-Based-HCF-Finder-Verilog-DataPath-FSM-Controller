@@ -6,6 +6,7 @@
 module HCF_finder(lt,gt,eq,ldA,ldB,sel1,sel2,sel_in,data_in,clk);
   output lt,gt,eq;
   input reg ldA,ldB,sel1,sel2,sel_in,clk;
+  input [15:0] data_in;
   
   wire [15:0] aOut,bOut,x,y,subOut,bus;
   
