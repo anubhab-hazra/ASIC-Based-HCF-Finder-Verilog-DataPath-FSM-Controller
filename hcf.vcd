@@ -1,0 +1,499 @@
+$date
+	Thu Dec 17 19:19:13 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module HCF_tb $end
+$var wire 1 ! sel_in $end
+$var wire 1 " sel2 $end
+$var wire 1 # sel1 $end
+$var wire 1 $ lt $end
+$var wire 1 % ldB $end
+$var wire 1 & ldA $end
+$var wire 1 ' gt $end
+$var wire 1 ( eq $end
+$var wire 1 ) done $end
+$var reg 1 * clk $end
+$var reg 32 + data_in [31:0] $end
+$var reg 1 , start $end
+$scope module CTR $end
+$var wire 1 * clk $end
+$var wire 1 , start $end
+$var wire 1 $ lt $end
+$var wire 1 ' gt $end
+$var wire 1 ( eq $end
+$var parameter 3 - S0 $end
+$var parameter 3 . S1 $end
+$var parameter 3 / S2 $end
+$var parameter 3 0 S3 $end
+$var parameter 3 1 S4 $end
+$var parameter 3 2 S5 $end
+$var reg 1 ) done $end
+$var reg 1 & ldA $end
+$var reg 1 % ldB $end
+$var reg 1 # sel1 $end
+$var reg 1 " sel2 $end
+$var reg 1 ! sel_in $end
+$var reg 3 3 state [2:0] $end
+$upscope $end
+$scope module DP $end
+$var wire 1 * clk $end
+$var wire 32 4 data_in [31:0] $end
+$var wire 1 & ldA $end
+$var wire 1 % ldB $end
+$var wire 1 # sel1 $end
+$var wire 1 " sel2 $end
+$var wire 1 ! sel_in $end
+$var wire 32 5 y [31:0] $end
+$var wire 32 6 x [31:0] $end
+$var wire 32 7 subOut [31:0] $end
+$var wire 1 $ lt $end
+$var wire 1 ' gt $end
+$var wire 1 ( eq $end
+$var wire 32 8 bus [31:0] $end
+$var wire 32 9 bOut [31:0] $end
+$var wire 32 : aOut [31:0] $end
+$var parameter 32 ; N $end
+$scope module A $end
+$var wire 1 * clk $end
+$var wire 1 & load $end
+$var wire 32 < data_in [31:0] $end
+$var parameter 32 = W $end
+$var reg 32 > data_out [31:0] $end
+$upscope $end
+$scope module B $end
+$var wire 1 * clk $end
+$var wire 1 % load $end
+$var wire 32 ? data_in [31:0] $end
+$var parameter 32 @ W $end
+$var reg 32 A data_out [31:0] $end
+$upscope $end
+$scope module c1 $end
+$var wire 32 B data0 [31:0] $end
+$var wire 32 C data1 [31:0] $end
+$var wire 1 $ lt $end
+$var wire 1 ' gt $end
+$var wire 1 ( eq $end
+$var parameter 32 D W $end
+$upscope $end
+$scope module mux_in1 $end
+$var wire 32 E in0 [31:0] $end
+$var wire 32 F in1 [31:0] $end
+$var wire 1 # sel $end
+$var wire 32 G out [31:0] $end
+$var parameter 32 H W $end
+$upscope $end
+$scope module mux_in2 $end
+$var wire 32 I in0 [31:0] $end
+$var wire 32 J in1 [31:0] $end
+$var wire 1 " sel $end
+$var wire 32 K out [31:0] $end
+$var parameter 32 L W $end
+$upscope $end
+$scope module mux_load $end
+$var wire 32 M in1 [31:0] $end
+$var wire 1 ! sel $end
+$var wire 32 N out [31:0] $end
+$var wire 32 O in0 [31:0] $end
+$var parameter 32 P W $end
+$upscope $end
+$scope module s1 $end
+$var wire 32 Q in0 [31:0] $end
+$var wire 32 R in1 [31:0] $end
+$var parameter 32 S W $end
+$var reg 32 T sOut [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 S
+b100000 P
+b100000 L
+b100000 H
+b100000 D
+b100000 @
+b100000 =
+b100000 ;
+b101 2
+b100 1
+b11 0
+b10 /
+b1 .
+b0 -
+$end
+#0
+$dumpvars
+bx T
+bx R
+bx Q
+bx O
+bx N
+bx M
+bx K
+bx J
+bx I
+bx G
+bx F
+bx E
+bx C
+bx B
+bx A
+bx ?
+bx >
+bx <
+bx :
+bx 9
+bx 8
+bx 7
+bx 6
+bx 5
+bx 4
+bx 3
+x,
+bx +
+0*
+x)
+x(
+x'
+x&
+x%
+x$
+x#
+x"
+x!
+$end
+#3
+1,
+#5
+0)
+1!
+0"
+0#
+0%
+1&
+b0 3
+1*
+#10
+0*
+#12
+b10001111 8
+b10001111 <
+b10001111 ?
+b10001111 N
+b10001111 +
+b10001111 4
+b10001111 M
+#15
+b0 7
+b0 O
+b0 T
+1%
+1!
+0&
+b10001111 6
+b10001111 G
+b10001111 Q
+b10001111 5
+b10001111 K
+b10001111 R
+b1 3
+b10001111 :
+b10001111 >
+b10001111 B
+b10001111 E
+b10001111 I
+1*
+#20
+0*
+#22
+b1001110 8
+b1001110 <
+b1001110 ?
+b1001110 N
+b1001110 +
+b1001110 4
+b1001110 M
+#25
+b1000001 7
+b1000001 O
+b1000001 T
+b1001110 5
+b1001110 K
+b1001110 R
+b1000001 8
+b1000001 <
+b1000001 ?
+b1000001 N
+1"
+0!
+0%
+0$
+1'
+0(
+b1001110 9
+b1001110 A
+b1001110 C
+b1001110 F
+b1001110 J
+b10 3
+1*
+#26
+1&
+#30
+0*
+#35
+b11111111111111111111111111110011 8
+b11111111111111111111111111110011 <
+b11111111111111111111111111110011 ?
+b11111111111111111111111111110011 N
+b11111111111111111111111111110011 7
+b11111111111111111111111111110011 O
+b11111111111111111111111111110011 T
+b1000001 6
+b1000001 G
+b1000001 Q
+1$
+0'
+b1000001 :
+b1000001 >
+b1000001 B
+b1000001 E
+b1000001 I
+1*
+#37
+b1101 8
+b1101 <
+b1101 ?
+b1101 N
+b1101 7
+b1101 O
+b1101 T
+b1001110 6
+b1001110 G
+b1001110 Q
+b1000001 5
+b1000001 K
+b1000001 R
+1#
+0"
+0&
+b11 3
+#38
+1%
+#40
+0*
+#45
+b11111111111111111111111111001100 8
+b11111111111111111111111111001100 <
+b11111111111111111111111111001100 ?
+b11111111111111111111111111001100 N
+b11111111111111111111111111001100 7
+b11111111111111111111111111001100 O
+b11111111111111111111111111001100 T
+b1101 6
+b1101 G
+b1101 Q
+0$
+1'
+b1101 9
+b1101 A
+b1101 C
+b1101 F
+b1101 J
+1*
+#47
+b110100 8
+b110100 <
+b110100 ?
+b110100 N
+b110100 7
+b110100 O
+b110100 T
+b1101 5
+b1101 K
+b1101 R
+b1000001 6
+b1000001 G
+b1000001 Q
+1"
+0#
+0%
+b100 3
+#48
+1&
+#50
+0*
+#55
+b100111 8
+b100111 <
+b100111 ?
+b100111 N
+b100111 7
+b100111 O
+b100111 T
+b110100 6
+b110100 G
+b110100 Q
+b110100 :
+b110100 >
+b110100 B
+b110100 E
+b110100 I
+1*
+#60
+0*
+#65
+b11010 8
+b11010 <
+b11010 ?
+b11010 N
+b11010 7
+b11010 O
+b11010 T
+b100111 6
+b100111 G
+b100111 Q
+b100111 :
+b100111 >
+b100111 B
+b100111 E
+b100111 I
+1*
+#70
+0*
+#75
+b1101 8
+b1101 <
+b1101 ?
+b1101 N
+b1101 7
+b1101 O
+b1101 T
+b11010 6
+b11010 G
+b11010 Q
+b11010 :
+b11010 >
+b11010 B
+b11010 E
+b11010 I
+1*
+#80
+0*
+#85
+b0 8
+b0 <
+b0 ?
+b0 N
+b0 7
+b0 O
+b0 T
+b1101 6
+b1101 G
+b1101 Q
+0'
+1(
+b1101 :
+b1101 >
+b1101 B
+b1101 E
+b1101 I
+1*
+#87
+1)
+0"
+0&
+b101 3
+#90
+0*
+#95
+1*
+#100
+0*
+#105
+1*
+#110
+0*
+#115
+1*
+#120
+0*
+#125
+1*
+#130
+0*
+#135
+1*
+#140
+0*
+#145
+1*
+#150
+0*
+#155
+1*
+#160
+0*
+#165
+1*
+#170
+0*
+#175
+1*
+#180
+0*
+#185
+1*
+#190
+0*
+#195
+1*
+#200
+0*
+#205
+1*
+#210
+0*
+#215
+1*
+#220
+0*
+#225
+1*
+#230
+0*
+#235
+1*
+#240
+0*
+#245
+1*
+#250
+0*
+#255
+1*
+#260
+0*
+#265
+1*
+#270
+0*
+#275
+1*
+#280
+0*
+#285
+1*
+#290
+0*
+#295
+1*
+#300
+0*
+#303
