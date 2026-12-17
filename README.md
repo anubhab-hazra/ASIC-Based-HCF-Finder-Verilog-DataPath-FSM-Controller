@@ -9,10 +9,10 @@ It uses the subtraction form of Euclid’s algorithm and demonstrates resource s
 The design repeatedly subtracts the smaller operand from the larger until both operands are equal. That equal value is the HCF.
 
 1. **Load Inputs**  
-   - Two 16-bit operands `A` and `B` are loaded into PIPO registers (`load_a`, `load_b`, `data_in`).  
+   - Two 32-bit operands `A` and `B` are loaded into PIPO registers (`load_a`, `load_b`, `data_in`).  
 
 2. **Compare**  
-   - A 16-bit comparator asserts `lt`, `gt`, or `eq` (`A < B`, `A > B`, `A == B`).  
+   - A 32-bit comparator asserts `lt`, `gt`, or `eq` (`A < B`, `A > B`, `A == B`).  
 
 3. **Subtract & Update**  
    - If `A < B`: compute `B = B - A` (via the shared subtractor) and reload `B`.  
@@ -28,11 +28,11 @@ The design repeatedly subtracts the smaller operand from the larger until both o
 
 ## Key Features
 - ✅ Clean Data Path / Control Path separation  
-- ✅ 16-bit datapath (parameterizable)  
+- ✅ 32-bit datapath (parameterizable)  
 - ✅ Two PIPO registers (A, B) for operand storage  
-- ✅ One 16-bit comparator (`lt`, `gt`, `eq`)  
-- ✅ One 16-bit subtractor shared by steering MUXes  
-- ✅ Three 16-bit 2:1 MUXes for input steering / resource sharing  
+- ✅ One 32-bit comparator (`lt`, `gt`, `eq`)  
+- ✅ One 32-bit subtractor shared by steering MUXes  
+- ✅ Three 32-bit 2:1 MUXes for input steering / resource sharing  
 - ✅ Small FSM controller (states: `S0` load A, `S1` load B, `S2` compare, `S3` B=B−A, `S4` A=A−B, `S5` done)  
 - ✅ Testbench & EDA Playground–ready examples
 
@@ -43,13 +43,13 @@ The design repeatedly subtracts the smaller operand from the larger until both o
   Clocked parallel-in parallel-out register used as storage for A and B. Inputs: `clk`, `rst`, `load`, `data_in`. Output: stored value.
 
 - **`comparator.v`**  
-  Combinational 16-bit comparator producing `lt`, `gt`, `eq` signals.
+  Combinational 32-bit comparator producing `lt`, `gt`, `eq` signals.
 
 - **`subtractor.v`** (`sub.v`)  
-  16-bit subtractor that computes `X - Y`. No special flags required; used with mux steering to compute either `A-B` or `B-A`.
+  32-bit subtractor that computes `X - Y`. No special flags required; used with mux steering to compute either `A-B` or `B-A`.
 
 - **`mux.v`**  
-  2:1 16-bit MUX module used to select the subtractor operands and select inputs onto the internal bus.
+  2:1 32-bit MUX module used to select the subtractor operands and select inputs onto the internal bus.
 
 - **`datapath.v`**  
   Instantiates registers (A, B), comparator, subtractor, and MUXes. Accepts control signals from controller:
